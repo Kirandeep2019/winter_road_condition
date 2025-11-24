@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.h5
+*.ckpt
+*.sqlite
+.DS_Store
+.env
+.ipynb_checkpoints/
+
